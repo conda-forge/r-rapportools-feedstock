@@ -3,7 +3,7 @@
 
 package:
   name: r-rapportools
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 520b39c51bd90b1136441f97551f298357bff21cbee4ebce85039543e93cb27b
 
 build:
-  number: 1
+  number: 2
   noarch: generic
   rpaths:
     - lib/R/lib/
